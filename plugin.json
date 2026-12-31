@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "auravms",
+  "displayName": "AuraVMS — Procurement, RFQs & Purchase Orders",
+  "version": "1.0.0",
+  "description": "Create and manage supplier RFQs, compare vendor quotes with L1/L2/L3 price and lead-time ranking, send throttled supplier reminders, and place purchase orders with human confirmation.",
+  "logo": "icon.png",
+  "suggestedPrompts": [
+    "List our active suppliers and open RFQs",
+    "Compare vendor quotes on our latest RFQ by L1/L2/L3 price and lead time",
+    "Create a draft RFQ for 500 units of anodized aluminum enclosures"
+  ],
+  "author": {
+    "name": "Vynara",
+    "url": "https://www.auravms.com"
+  },
+  "homepage": "https://www.auravms.com/agents",
+  "repository": "https://github.com/barotdhrumil21/auravms-antigravity-plugin"
+}
